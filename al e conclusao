@@ -1,0 +1,28 @@
+[1mdiff --git a/.gitignore b/.gitignore[m
+[1mindex e319137..df982a1 100644[m
+[1m--- a/.gitignore[m
+[1m+++ b/.gitignore[m
+[36m@@ -10,4 +10,6 @@[m [m__pycache__/[m
+ # Checkpoints do Jupyter[m
+ .ipynb_checkpoints/[m
+ [m
+[31m-data/processed/*.db[m
+\ No newline at end of file[m
+[32m+[m[32mdata/processed/*.db[m
+[32m+[m
+[32m+[m[32m~$*[m
+\ No newline at end of file[m
+[1mdiff --git a/.gitignore b/.gitignore[m
+[1mindex e319137..df982a1 100644[m
+[1m--- a/.gitignore[m
+[1m+++ b/.gitignore[m
+[36m@@ -10,4 +10,6 @@[m [m__pycache__/[m
+ # Checkpoints do Jupyter[m
+ .ipynb_checkpoints/[m
+ [m
+[31m-data/processed/*.db[m
+\ No newline at end of file[m
+[32m+[m[32mdata/processed/*.db[m
+[32m+[m
+[32m+[m[32m~$*[m
+\ No newline at end of file[m
