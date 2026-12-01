@@ -58,7 +58,7 @@ Praticar o caminho completo de um analista de dados em um cenário parecido com 
 | Etapa | Descrição | Status |
 |---|---|---|
 | 1 - Banco de dados | Modelagem das tabelas, limpeza dos dados com Python, carga automática no banco e validação com SQL | ✅ Concluída |
-| 2 - Excel | Importação com Power Query, painel de vendas mensal e análises de Cohort e RFM | ⏳ A fazer |
+| 2 - Excel | Importação com Power Query, painel de vendas mensal e análises de Cohort e RFM | 🔄 Em andamento |
 | 3 - Power BI | Painéis Comercial, Produtos e Financeiro | ⏳ A fazer |
 | 4 - Análise completa | Análises descritiva, diagnóstica, preditiva e prescritiva | ⏳ A fazer |
 | 5 - Dashboard web | Dashboard em Python (Streamlit) publicado na internet | ⏳ A fazer |
@@ -99,7 +99,33 @@ distribuidora-vale-sul/
 
 ## 📈 Resultados
 
-*(serão adicionados ao final das análises)*
+> As conclusões completas de cada pergunta estão em [`docs/conclusoes.md`](docs/conclusoes.md).
+
+### Etapa 2 - Excel
+
+**Pergunta 1 - Quanto vendemos por mês e estamos crescendo?**
+
+Faturamento mensal de 2023 a 2025, comparando o mesmo mês entre os anos (em verde, os meses que faturaram mais que no ano anterior).
+
+![Faturamento mensal 2023-2025 - tabela](docs/img/p1_faturamento_mensal_tabela.png)
+
+![Faturamento mensal 2023-2025 - gráfico](docs/img/p1_faturamento_mensal_grafico.png)
+
+Comparativo de crescimento entre os anos.
+
+![Comparativo anual](docs/img/p1_comparativo_anual.png)
+
+**Pergunta 2 - Em que época do ano vendemos mais, e de quê?**
+
+Faturamento, quantidade vendida e valor médio por unidade de cada categoria.
+
+![Faturamento x quantidade por categoria](docs/img/p2_faturamento_x_quantidade.png)
+
+Média de vendas por mês de cada categoria (média de 2023 a 2025).
+
+![Média de vendas por mês e categoria - tabela](docs/img/p2_media_vendas_categoria_tabela.png)
+
+![Média de vendas por mês e categoria - gráfico](docs/img/p2_media_vendas_categoria_grafico.png)
 
 ---
 
