@@ -4,3 +4,6 @@ Utilizando a data de faturamento de cada pedido e desconsiderando os pedidos can
 Analisando os dados de janeiro de 2023 a dezembro de 2025, tivemos um crescimento médio de 11,83% ao ano, o que equivale a 25,06% no total do período. O único mês que não cresceu em relação ao mesmo mês do ano anterior foi outubro de 2025.
 
 A coluna de 2026 mostra apenas janeiro, com o faturamento de pedidos feitos ainda em 2025. Por isso não é um ano completo e não entra na comparação
+
+## Pergunta 2 - Em que época do ano vendemos mais, e de quê?
+O crescimento de faturamento nos meses de dezembro, novembro, fevereiro e janeiro se dá principalmente pelo aumento de vendas das bebidas, enquanto as outras categorias crescem pouco. Verifiquei se houve um aumento de descontos na mesma faixa de tempo, mas não houve. Acredito que o aumento das vendas ocorre por causa das festas e feriados desses meses.
