@@ -127,6 +127,16 @@ Média de vendas por mês de cada categoria (média de 2023 a 2025).
 
 ![Média de vendas por mês e categoria - gráfico](docs/img/p2_media_vendas_categoria_grafico.png)
 
+**Pergunta 3 - Quais vendedores e qual canal (externo ou televendas) vendem mais?**
+
+Faturamento de cada vendedor por canal (2023 a 2025, apenas pedidos faturados).
+
+![Faturamento por vendedor e canal - tabela](docs/img/p3_vendas_vendedor_canal_tabela.png)
+
+![Faturamento por vendedor](docs/img/p3_vendas_por_vendedor_grafico.png)
+
+![Faturamento por canal](docs/img/p3_vendas_por_canal_grafico.png)
+
 ---
 
 ## 👤 Autor
