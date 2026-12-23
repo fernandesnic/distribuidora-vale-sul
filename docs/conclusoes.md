@@ -10,3 +10,19 @@ O crescimento de faturamento nos meses de dezembro, novembro, fevereiro e janeir
 
 ## Pergunta 3 - Quais vendedores e qual canal (externo ou televendas) vendem mais?
 O canal que vende mais é o canal externo, com mais de 140 milhões, televendas vende pouco mais de 10 milhoes, o que da perto de 7,25% do valor que o canal externo fatura, pegando uma média de faturamento por vendedor em cada canal, notamos que em média o canal externo fatura 8.3 Milhões por vendedor, e o canal televendas 2,6 Milhões. E, os 3 vendedores que mais vendem são em ordem: Rodrigo Silva, Natália Araujo e Leandro Nunes
+
+## Pergunta 4 - Quem são nossos melhores clientes?
+
+Nossos melhores clientes são os **Excepcionais**: apenas 146 clientes (12,2% da base) que trazem um terço do faturamento (33,2%). Eles compram com frequência, gastam bem e compraram nos últimos 30 dias. Cada um gastou em média R$ 346 mil no período, contra R$ 103 mil de um cliente Regular.
+
+Os cinco Excepcionais que mais gastaram são:
+
+1. Supermercado do Zé Costa (R$ 2,73 milhões)
+2. Empório Aurora Dias (R$ 2,67 milhões)
+3. Mini Mercado Estrela Araújo (R$ 2,27 milhões)
+4. Supermercado do Bairro Ferreira (R$ 1,82 milhão)
+5. Empório São Jorge Barbosa (R$ 1,72 milhão)
+
+Como eles já compram naturalmente, a prioridade é manter o bom atendimento, sem gastar esforço de venda.
+
+O esforço deve ir para os 39 **Sumidos valiosos**: eles gastaram em média R$ 327 mil, quase o mesmo que os Excepcionais, mas estão há mais de 30.
